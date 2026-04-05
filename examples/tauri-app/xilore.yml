@@ -1,0 +1,27 @@
+# 与 tauri dev 的工作目录一致时使用（examples/tauri-app）
+log:
+  path: ./logs
+  file_prefix: tauri-app
+  app_name: tauri-demo
+  color: true
+  detail:
+    trace:
+      print: true
+      write: false
+      upload: false
+    debug:
+      print: true
+      write: true
+      upload: false
+    info:
+      print: true
+      write: true
+      upload: false
+    warn:
+      print: true
+      write: true
+      upload: false
+    error:
+      print: true
+      write: true
+      upload: false

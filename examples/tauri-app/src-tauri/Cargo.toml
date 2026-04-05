@@ -1,0 +1,14 @@
+[package]
+name = "xilore-tauri-example"
+version = "0.1.0"
+description = "Tauri example for xilore-log4rust"
+edition = "2021"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+log = "0.4"
+tauri = { version = "2", features = [] }
+xilore-log4rust = { path = "../../.." }

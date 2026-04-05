@@ -26,3 +26,8 @@ tempfile = "3"
 [[example]]
 name = "basic"
 required-features = ["log-integration"]
+
+[workspace]
+members = [".", "examples/tauri-app/src-tauri"]
+resolver = "2"
+default-members = ["."]

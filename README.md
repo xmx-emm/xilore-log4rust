@@ -43,6 +43,22 @@ log.info("hello");
 
 配置示例与键说明与 xilore-log4j 的 README 一致（`log.path`、`log.detail.*`、`log.exclude` 等）。Rust 侧不实现 JULI 桥接，`jul_bridge_enabled` 无效果。
 
+## Tauri 示例
+
+仓库内提供最小可运行示例：[examples/tauri-app](examples/tauri-app)（Vite + Tauri 2）。在后端 `main` 中调用 `xilore_log4rust::init()` 后使用 `log` 宏即可。
+
+```bash
+cd examples/tauri-app
+npm install
+npm run tauri:dev
+```
+
+从仓库根目录仅编译后端（需已解析依赖）：
+
+```bash
+cargo check -p xilore-tauri-example
+```
+
 ## 与 Java 的差异摘要
 
 | 项目 | Java | Rust |

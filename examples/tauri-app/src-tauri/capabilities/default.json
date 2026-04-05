@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "description": "Main window: default core permissions + custom command IPC",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:webview:allow-webview-close",
+    "core:window:allow-close",
+    "core:window:allow-set-focus"
+  ]
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>xilore-log4rust · Tauri</title>
+    <script type="module" src="/src/main.js"></script>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 1.5rem;
+        line-height: 1.5;
+      }
+      button {
+        margin-top: 0.75rem;
+        padding: 0.5rem 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>xilore-log4rust + Tauri</h1>
+    <p>Rust 侧在启动时已执行 <code>xilore_log4rust::init()</code>。请查看运行 <code>tauri dev</code> 的终端输出。</p>
+    <p>
+      <button type="button" id="btn">调用 greet（后端 <code>log::debug!</code>）</button>
+    </p>
+    <p id="out" aria-live="polite"></p>
+  </body>
+</html>
