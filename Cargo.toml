@@ -1,0 +1,28 @@
+[package]
+name = "xilore-log4rust"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Xilore logging for Rust — configuration and outputs aligned with xilore-log4j"
+repository = "https://github.com/xilore/xilore-log4rust"
+
+[features]
+default = ["log-integration"]
+log-integration = ["dep:log"]
+
+[dependencies]
+chrono = "0.4"
+ctrlc = "3"
+log = { version = "0.4", optional = true, features = ["std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+ureq = "2"
+
+[dev-dependencies]
+log = "0.4"
+tempfile = "3"
+
+[[example]]
+name = "basic"
+required-features = ["log-integration"]
